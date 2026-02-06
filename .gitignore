@@ -1,0 +1,16 @@
+# Virtual env
+.venv/
+
+# Datasets / models / outputs
+Celeb_fake_face_only/
+Celeb_real_face_only/
+FF_Face_only_data/
+Models/
+Models-20211029T091954Z-002/
+uploaded_images/
+uploaded_videos/
+fake_test/
+
+# Big archives
+*.zip
+*.rar
